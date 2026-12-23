@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcpbackend/mcp-server",
+  "title": "MCP backend for AI coding agents by MCPBackend",
+  "description": "Backend for AI coding agents: projects, database tables, auth, row policies, API keys and webhooks.",
+  "repository": {
+    "url": "https://github.com/mcpbackend/mcp-server",
+    "source": "github"
+  },
+  "websiteUrl": "https://mcpbackend.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mcpbackend.com/mcp"
+    }
+  ]
+}
